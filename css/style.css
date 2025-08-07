@@ -1,0 +1,355 @@
+.hero {
+    color: #fff;
+    height: 580px;
+    background-image: url(../img/img1.jpg);
+    background-size: cover;
+    overflow: hidden;
+    flex-direction: column;
+
+    header {
+        padding: 10px 40px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .logo {
+            display: block;
+
+            img {
+                display: block;
+                height: 60px;
+            }
+        }
+
+        nav {
+            ul {
+                display: flex;
+                align-items: center;
+                gap: 50px;
+            }
+
+            a {
+                font-size: 14px;
+                font-weight: 400;
+
+                &:hover {
+                    color: darkblue;
+                    text-decoration: underline;
+                }
+            }
+        }
+    }
+
+    h2 {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 50px;
+        font-weight: 700;
+        margin: 0;
+        text-align: center;
+    }
+
+    p {
+        position: absolute;
+        bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 150px;
+        margin: 0;
+        text-align: center;
+        max-width: 100%;
+        white-space: nowrap;
+    }
+}
+
+.container {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding-inline: 40px;
+}
+
+.container {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding-inline: 40px;
+}
+
+main {
+    .main-section {
+        padding: 60px 0 20px;
+
+        .heading-group {
+            text-align: center;
+            margin: 0 0 30px;
+
+            span {
+                color: hotpink;
+                font-size: 30px;
+                font-weight: 400;
+                letter-spacing: 0.08em;
+                display: block;
+                margin-top: 10px;
+            }
+
+            &::before {
+                content: "";
+                display: block;
+                width: 150px;
+                height: 2px;
+                background-color: black;
+                border-radius: 4px;
+                margin: 20px auto 0;
+            }
+
+            &::after {
+                content: "";
+                display: block;
+                width: 150px;
+                height: 2px;
+                background-color: black;
+                border-radius: 4px;
+                margin: 12px auto 0;
+            }
+        }
+    }
+
+    .menu {
+        text-align: center;
+
+        #season {
+            display: grid;
+            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            max-width: 1020px;
+            margin: auto;
+            padding: 30px;
+            background-color: lightpink;
+        }
+
+        img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+        }
+
+        h1 {
+            margin: 30px 0;
+            font-size: 40px;
+        }
+
+        h2 {
+            margin-top: 6px;
+        }
+
+        #recommend {
+            display: grid;
+            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            max-width: 1020px;
+            margin: auto;
+            padding: 30px;
+            background-color: lightpink;
+        }
+
+        img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+        }
+
+        h1 {
+            margin: 30px 0;
+            font-size: 40px;
+        }
+
+        h2 {
+            margin-top: 6px;
+        }
+    }
+}
+
+.customer {
+    text-align: center;
+    background-color: lightgray;
+
+    .layout {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        margin-top: 50px;
+        margin-inline: auto;
+        max-width: 900px;
+    }
+
+    .label {
+        margin-bottom: 20px;
+        font-size: 16px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .button {
+        display: inline-block;
+        color: #fff;
+        background-color: hotpink;
+        padding: 1em 2em;
+        border-radius: 8px;
+    }
+}
+
+footer {
+    color: ghostwhite;
+    background-color: lightpink;
+    padding: 40px 20px 20px;
+    display: grid;
+    justify-items: center;
+    gap: 45px;
+
+    .logo {
+        display: block;
+
+        img {
+            display: block;
+            height: 70px;
+        }
+    }
+
+    ul {
+        display: flex;
+        gap: 40px;
+
+        a {
+            font-size: 14px;
+        }
+    }
+
+    .copyright {
+        font-size: 12px;
+    }
+}
+
+.second {
+    padding: 10px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #aaa;
+    .logo {
+        display: block;
+
+        img {
+            display: block;
+            height: 60px;
+        }
+    }
+
+    nav {
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        a {
+            font-size: 14px;
+            font-weight: 400;
+
+            &:hover {
+                color: darkblue;
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+.menu-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.menu-card {
+    padding: 10px;
+    background-color: lightgray;
+    border-radius: 20px;
+    display: grid;
+    gap: 5px;
+
+    img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+
+    .name {
+        font-size: 15px;
+    }
+
+    .price {
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1;
+        letter-spacing: 0;
+        text-align: right;
+    }
+}
+
+p {
+    font-size: 20px;
+}
+
+form {
+    display: grid;
+    justify-items: center;
+
+    .form-item {
+        text-align: center;
+        gap: 10px;
+
+        label {
+            font-size: 25px;
+        }
+
+        +.form-item {
+            margin-top: 30px;
+        }
+
+        input,
+        textarea {
+            border: 1px solid #aaa;
+            padding: 0.8em 0.5em;
+            border-radius: 8px;
+
+            &::placeholder {
+                color: #aaa;
+            }
+        }
+
+        textarea {
+            resize: none;
+        }
+    }
+
+
+    label {
+        display: block;
+        margin-bottom: 1rem;
+    }
+
+    #btn {
+        background: lightpink;
+        padding: .75rem 1rem;
+        border-radius: 8px;
+        margin-bottom: 20px;
+    }
+
+    #btn:disabled {
+        background-color: darkgray;
+    }
+
+}

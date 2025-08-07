@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>お問い合わせ</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+    <header class="second">
+        <h1>
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="DESIGN CAKEロゴ">
+            </a>
+        </h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="index.html#season">期間限定/おすすめ商品</li>
+                <li><a href="menu.html">メニュー一覧</a></li>
+                <li><a href="customer.html">お問い合わせ</a></li>
+            </ul>
+        </nav>
+    </header>
+    <p>※当ページにご入力されたニックネームや感想、疑問点などホームページに掲載する可能性があることをご承知おきください</p>
+    <form class="form-box" action="https://api.staticforms.xyz/submit" method="post">
+        <input type="hidden" name="accessKey" value="sf_1hndmhmng1i2mlijcj3bb6ee">
+        <input type="hidden" name="redirectTo" value="index.html">
+        <div class="form-item">
+            <label>ニックネーム</label>
+            <input type="text" name="name" placeholder="ニックネーム">
+        </div>
+        <div class="form-item">
+            <label>メールアドレス</label>
+            <input type="email" name="email" placeholder="例) designcake@example.com">
+        </div>
+        <div class="form-item">
+            <label>感想またはお問い合わせ</label>
+            <textarea rows="8" name="message" placeholder="当店をご利用しての感想やご不明点などご自由にご入力ください"></textarea>
+        </div>
+        <label><input id="check" type="checkbox">入力内容を掲載する可能性があることに同意する</label>
+        <input id="btn" type="submit" value="送信する" disabled>
+    </form>
+    <footer>
+        <a href="index.html" class="logo">
+            <img src="img/logo.png" alt="DESIGN CAKEのロゴ">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">店舗情報</a></li>
+                <li><a href="index.html#season">期間限定/おすすめ商品</li>
+                <li><a href="menu.html">メニュー一覧</a></li>
+                <li><a href="customer.html">お問い合わせ</a></li>
+            </ul>
+        </nav>
+        <p class="copyright">&copy; 2025 DESIGN CAKE</p>
+    </footer>
+</body>
+
+</html>
